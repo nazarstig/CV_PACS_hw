@@ -1,0 +1,7 @@
+# Model weights: large binary files, kept locally / on Google Drive, not in git
+checkpoints/
+*.pt
+*.pth
+
+# Archives downloaded from Colab
+*.zip
