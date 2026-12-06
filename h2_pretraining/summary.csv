@@ -1,0 +1,9 @@
+,,id_acc,id_acc,ood_acc,ood_acc,ood_bal_acc,ood_bal_acc,oracle_acc,oracle_acc,gap_lodo,gap_lodo,gap_oracle,gap_oracle
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+target,model,,,,,,,,,,,,
+art_painting,clip,98.2,0.1,94.8,0.7,95.2,0.5,96.7,0.0,3.4,0.8,3.3,0.9
+art_painting,vit_in21k,97.7,0.2,91.8,0.5,92.4,0.6,96.1,0.0,5.9,0.5,4.7,1.5
+cartoon,clip,97.3,0.4,95.3,0.4,95.8,0.4,99.4,0.0,2.0,0.4,2.7,1.0
+cartoon,vit_in21k,97.0,0.2,82.5,1.0,85.3,0.8,96.6,0.0,14.6,0.9,12.4,1.1
+sketch,clip,98.5,0.1,85.6,0.8,89.2,0.8,97.1,0.0,12.9,0.8,11.1,0.4
+sketch,vit_in21k,97.2,0.2,78.0,1.3,77.5,2.1,96.6,0.0,19.2,1.2,16.4,1.3

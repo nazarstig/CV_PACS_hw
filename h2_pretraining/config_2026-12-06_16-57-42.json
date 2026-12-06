@@ -1,0 +1,31 @@
+{
+  "SMOKE_TEST": false,
+  "MODELS": {
+    "vit_in21k": "vit_base_patch32_224.augreg_in21k_ft_in1k",
+    "clip": "vit_base_patch32_clip_224.openai"
+  },
+  "TARGETS": [
+    "art_painting",
+    "cartoon",
+    "sketch"
+  ],
+  "SEEDS": [
+    0,
+    1,
+    2
+  ],
+  "ORACLE_SEEDS": [
+    0
+  ],
+  "SPLIT_SEED": 0,
+  "EPOCHS": 8,
+  "IMG_SIZE": 224,
+  "BATCH_SIZE": 64,
+  "LR_BACKBONE": 1e-05,
+  "LR_HEAD": 0.001,
+  "WEIGHT_DECAY": 0.05,
+  "WARMUP_EPOCHS": 1,
+  "GRAD_CLIP": 1.0,
+  "LABEL_SMOOTHING": 0.1,
+  "timm": "1.0.31"
+}
