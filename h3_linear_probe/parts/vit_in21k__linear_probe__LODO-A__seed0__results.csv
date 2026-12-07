@@ -1,0 +1,4 @@
+model,variant,run,seed,eval_set,n,acc,bal_acc
+vit_in21k,linear_probe,LODO-A,0,id,1191,0.9336692094802856,0.9419046393812921
+vit_in21k,linear_probe,LODO-A,0,ood_all,2048,0.8642578125,0.862380392487899
+vit_in21k,linear_probe,LODO-A,0,ood_test,307,0.8273615837097168,0.8191418685193039

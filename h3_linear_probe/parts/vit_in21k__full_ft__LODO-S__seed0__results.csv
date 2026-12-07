@@ -1,0 +1,4 @@
+model,run,seed,eval_set,n,acc,bal_acc,variant
+vit_in21k,LODO-S,0,id,909,0.9713971614837646,0.9733649572505572,full_ft
+vit_in21k,LODO-S,0,ood_all,3929,0.7671163082122803,0.7724023186416554,full_ft
+vit_in21k,LODO-S,0,ood_test,589,0.7928692698478699,0.7936374018581356,full_ft
