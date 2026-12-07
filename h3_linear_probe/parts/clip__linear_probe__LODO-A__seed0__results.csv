@@ -1,0 +1,4 @@
+model,variant,run,seed,eval_set,n,acc,bal_acc
+clip,linear_probe,LODO-A,0,id,1191,0.958858072757721,0.9647320592933494
+clip,linear_probe,LODO-A,0,ood_all,2048,0.9404296875,0.9409421711190183
+clip,linear_probe,LODO-A,0,ood_test,307,0.9348534345626831,0.9329637959357434

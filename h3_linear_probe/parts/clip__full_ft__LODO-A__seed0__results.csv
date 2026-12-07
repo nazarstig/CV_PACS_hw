@@ -1,0 +1,4 @@
+model,run,seed,eval_set,n,acc,bal_acc,variant
+clip,LODO-A,0,id,1191,0.9806885123252868,0.9836974924076324,full_ft
+clip,LODO-A,0,ood_all,2048,0.95556640625,0.957681900309655,full_ft
+clip,LODO-A,0,ood_test,307,0.9446253776550292,0.939910094863732,full_ft

@@ -1,0 +1,53 @@
+{
+  "SMOKE_TEST": false,
+  "MODELS": {
+    "vit_in21k": "vit_base_patch32_224.augreg_in21k_ft_in1k",
+    "clip": "vit_base_patch32_clip_224.openai"
+  },
+  "LPFT_MODELS": [
+    "clip"
+  ],
+  "TARGETS": [
+    "art_painting",
+    "cartoon",
+    "sketch"
+  ],
+  "SPLIT_SEED": 0,
+  "SEEDS": [
+    0,
+    1,
+    2
+  ],
+  "EPOCHS": 8,
+  "IMG_SIZE": 224,
+  "BATCH_SIZE": 64,
+  "LR_BACKBONE": 1e-05,
+  "LR_HEAD": 0.001,
+  "WEIGHT_DECAY": 0.05,
+  "WARMUP_EPOCHS": 1,
+  "GRAD_CLIP": 1.0,
+  "LABEL_SMOOTHING": 0.1,
+  "LR_HEAD_LPFT": 1e-05,
+  "LP_C_GRID": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "ZS_ARCH": "ViT-B-32",
+  "ZS_PRETRAINED": "openai",
+  "ZS_PROMPTS": {
+    "zero_shot_photo": [
+      "a photo of a {}."
+    ],
+    "zero_shot_styles": [
+      "a photo of a {}.",
+      "a painting of a {}.",
+      "a cartoon of a {}.",
+      "a sketch of a {}.",
+      "a drawing of a {}.",
+      "an image of a {}."
+    ]
+  },
+  "timm": "1.0.31"
+}
