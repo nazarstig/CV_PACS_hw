@@ -1,0 +1,11 @@
+,,,d_id,d_id,d_ood,d_ood
+,,,mean,std,mean,std
+model,target,variant,,,,
+clip,art_painting,no_color,-0.1,0.3,0.5,0.3
+clip,art_painting,randaug,-0.3,0.1,0.4,0.5
+clip,sketch,no_color,-0.0,0.4,1.1,1.0
+clip,sketch,randaug,0.0,0.4,1.1,2.2
+vit_in21k,art_painting,no_color,-0.3,0.1,-0.1,0.8
+vit_in21k,art_painting,randaug,-0.4,0.3,-0.3,0.4
+vit_in21k,sketch,no_color,-0.2,0.2,3.2,1.2
+vit_in21k,sketch,randaug,-0.1,0.4,-0.4,1.6
