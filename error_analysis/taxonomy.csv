@@ -1,0 +1,71 @@
+k,domain,row_id,true,predicted,conf,category
+1,art_painting,120,dog,giraffe,0.564,heavy abstraction
+2,art_painting,260,dog,horse,0.881,look-alike animal
+3,art_painting,912,giraffe,horse,0.487,look-alike animal
+4,art_painting,645,giraffe,horse,0.57,look-alike animal
+5,art_painting,1967,person,horse,0.29,several objects / context
+6,art_painting,489,elephant,person,0.614,heavy abstraction
+7,art_painting,816,giraffe,horse,0.821,look-alike animal
+8,art_painting,709,giraffe,horse,0.48,look-alike animal
+9,art_painting,1041,guitar,horse,0.214,several objects / context
+10,art_painting,2047,person,horse,0.404,several objects / context
+11,art_painting,167,dog,person,0.425,questionable label
+12,art_painting,410,elephant,horse,0.498,look-alike animal
+13,art_painting,516,elephant,horse,0.489,look-alike animal
+14,art_painting,1629,person,dog,0.889,heavy abstraction
+15,art_painting,197,dog,horse,0.502,look-alike animal
+16,art_painting,302,dog,horse,0.678,look-alike animal
+17,art_painting,385,elephant,giraffe,0.636,heavy abstraction
+18,art_painting,1905,person,horse,0.685,several objects / context
+19,art_painting,1385,house,horse,0.472,unexplained
+20,art_painting,690,giraffe,person,0.355,several objects / context
+21,cartoon,2683,elephant,dog,0.734,anthropomorphic caricature
+22,cartoon,2332,dog,elephant,0.329,anthropomorphic caricature
+23,cartoon,3563,horse,dog,0.836,look-alike animal
+24,cartoon,2291,dog,person,0.617,anthropomorphic caricature
+25,cartoon,2564,elephant,dog,0.923,look-alike animal
+26,cartoon,3411,horse,dog,0.682,look-alike animal
+27,cartoon,4181,person,elephant,0.804,heavy abstraction
+28,cartoon,2543,elephant,horse,0.257,look-alike animal
+29,cartoon,3585,horse,person,0.679,anthropomorphic caricature
+30,cartoon,2123,dog,giraffe,0.904,look-alike animal
+31,cartoon,2829,elephant,horse,0.539,look-alike animal
+32,cartoon,3558,horse,dog,0.381,look-alike animal
+33,cartoon,2865,elephant,dog,0.569,look-alike animal
+34,cartoon,3385,horse,dog,0.726,look-alike animal
+35,cartoon,3665,horse,dog,0.792,look-alike animal
+36,cartoon,3582,horse,dog,0.512,anthropomorphic caricature
+37,cartoon,2887,elephant,dog,0.542,look-alike animal
+38,cartoon,3078,giraffe,dog,0.38,anthropomorphic caricature
+39,cartoon,2423,dog,giraffe,0.888,look-alike animal
+40,cartoon,2406,dog,person,0.781,anthropomorphic caricature
+41,sketch,7304,elephant,person,0.608,partial object / crop
+42,sketch,8470,guitar,person,0.738,partial object / crop
+43,sketch,7508,elephant,dog,0.684,poor or illegible drawing
+44,sketch,8199,giraffe,horse,0.847,look-alike animal
+45,sketch,9717,horse,dog,0.836,look-alike animal
+46,sketch,7557,elephant,dog,0.925,look-alike animal
+47,sketch,9053,horse,dog,0.907,look-alike animal
+48,sketch,7674,giraffe,person,0.662,partial object / crop
+49,sketch,8221,giraffe,person,0.638,partial object / crop
+50,sketch,7256,elephant,dog,0.838,look-alike animal
+51,sketch,7763,giraffe,person,0.631,partial object / crop
+52,sketch,6477,dog,elephant,0.353,poor or illegible drawing
+53,sketch,8850,guitar,person,0.766,poor or illegible drawing
+54,sketch,8985,horse,dog,0.422,look-alike animal
+55,sketch,6686,dog,horse,0.752,look-alike animal
+56,sketch,8194,giraffe,horse,0.863,look-alike animal
+57,sketch,9332,horse,dog,0.699,poor or illegible drawing
+58,sketch,7787,giraffe,horse,0.439,look-alike animal
+59,sketch,8056,giraffe,dog,0.731,look-alike animal
+60,sketch,6522,dog,elephant,0.54,look-alike animal
+61,sketch,7059,elephant,person,0.768,poor or illegible drawing
+62,sketch,7817,giraffe,dog,0.718,look-alike animal
+63,sketch,7013,elephant,horse,0.633,look-alike animal
+64,sketch,8246,giraffe,horse,0.651,look-alike animal
+65,sketch,7561,elephant,dog,0.617,poor or illegible drawing
+66,sketch,8312,giraffe,horse,0.548,look-alike animal
+67,sketch,7698,giraffe,horse,0.903,look-alike animal
+68,sketch,9142,horse,dog,0.724,look-alike animal
+69,sketch,6313,dog,person,0.357,partial object / crop
+70,sketch,6162,dog,elephant,0.881,poor or illegible drawing

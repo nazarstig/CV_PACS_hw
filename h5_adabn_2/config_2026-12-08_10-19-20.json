@@ -1,0 +1,36 @@
+{
+  "SMOKE_TEST": false,
+  "MODEL_NAME": "efficientnet_b0.ra_in1k",
+  "TARGETS": [
+    "art_painting",
+    "cartoon",
+    "sketch"
+  ],
+  "SPLIT_SEED": 0,
+  "SEEDS": [
+    0,
+    1,
+    2
+  ],
+  "ORACLE_SEEDS": [
+    0
+  ],
+  "EPOCHS": 10,
+  "IMG_SIZE": 224,
+  "BATCH_SIZE": 64,
+  "ADAPT_SIZES": [
+    16,
+    64,
+    256,
+    null
+  ],
+  "LR_BACKBONE": 0.0001,
+  "LR_HEAD": 0.001,
+  "WEIGHT_DECAY": 0.05,
+  "WARMUP_EPOCHS": 0,
+  "GRAD_CLIP": null,
+  "LABEL_SMOOTHING": 0.1,
+  "ADAPT_SHUFFLE": true,
+  "H5_TAG": "h5",
+  "timm": "1.0.31"
+}
